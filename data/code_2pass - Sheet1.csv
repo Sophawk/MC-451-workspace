@@ -1,0 +1,85 @@
+# ---- Read your two coding passes: c:/Users/sophi/OneDrive/MC-451 Workspace/MC-451-workspace-main/MC-451-workspace/data/code_2pass - Sheet1.csv ----
+library(tidyverse)
+
+# Every column is read as text, so a long id keeps every digit and codes stay codes.
+# Prints nothing.
+code_2pass_sheet1 <- read_csv(
+  "c:/Users/sophi/OneDrive/MC-451 Workspace/MC-451-workspace-main/MC-451-workspace/data/code_2pass - Sheet1.csv",
+  col_types = cols(.default = col_character())
+)
+
+# Look at every column: its name and its first values. Each pass should have its own column.
+glimpse(code_2pass_sheet1)
+# ---- Keep the items you coded in both passes: codes ----
+library(v2v)   # the course package, for reliability() below
+
+# code_2pass_sheet1 holds both passes. An item you coded only once has NA in
+# the other pass, so it is left out of the check. Prints nothing.
+codes_passes <- code_2pass_sheet1 %>%
+  filter(!is.na(comments...1), !is.na(comments...5))
+
+# ---- Reliability: compare your two coding passes ----
+# The share of items where pass 1 and pass 2 gave the same code.
+codes_passes %>%
+  summarize(
+    items = n(),
+    share_agree = mean(comments...1 == comments...5)
+  )
+
+# Every pair of codes, and how many items got it. The n column adds up to the items.
+codes_passes %>%
+  count(comments...1, comments...5)
+
+# Cohen's kappa, from the irr package: give it the two code columns.
+codes_passes %>%
+  select(comments...1, comments...5) %>%
+  irr::kappa2()
+
+# Every code either pass used, in one list, so both passes number the codes the same way.
+codes <- codes_passes %>%
+  pivot_longer(c(comments...1, comments...5), values_to = "code") %>%
+  distinct(code) %>%
+  pull(code)
+
+# Krippendorff's alpha: irr wants numbers and one row per pass, so number the codes, then
+# turn the two columns on their side.
+codes_passes %>%
+  mutate(across(c(comments...1, comments...5), ~ as.integer(factor(.x, levels = codes)))) %>%
+  select(comments...1, comments...5) %>%
+  t() %>%
+  irr::kripp.alpha(method = "nominal")
+
+# Check: the v2v wrapper prints the same kappa.
+reliability(
+  pull(codes_passes, comments...1),
+  pull(codes_passes, comments...5),
+  method = "kappa"
+)
+comments ,message_target,slang_use_by_commenters,quoting_broski,comments ,message_target,slang_use_by_commenters,quoting_broski
+i feel like a dog running around the house because its owner finally came home,unclassifiable,no slang,no quote,i feel like a dog running around the house because its owner finally came home,unclassifiable,no slang,no quote
+"just hootin and hollering at the random people working there😭
+",unclassifiable,no slang,no quote,"just hootin and hollering at the random people working there😭
+",unclassifiable,no slang,no quote
+felt like i was high the whole video,broadcast to the room,no slang,no quote,felt like i was high the whole video,broadcast to the room,no slang,no quote
+God I missed you,directed at broski,no slang,no quote,God I missed you,directed at broski,no slang,no quote
+Hitting this video like a cigarette,broadcast to the room,no slang,no quote,Hitting this video like a cigarette,broadcast to the room,no slang,no quote
+HER CROWD WORK W THE WHIP GUY HAD ME CRACKLIN,broadcast to the room,no slang,no quote,HER CROWD WORK W THE WHIP GUY HAD ME CRACKLIN,broadcast to the room,no slang,no quote
+brittany broski’s back  bestie taylor in video  ren fair visit  oh we are so back team,broadcast to the room,no slang,no quote,brittany broski’s back  bestie taylor in video  ren fair visit  oh we are so back team,broadcast to the room,no slang,no quote
+Me trying to impress monk trade,unclassifiable,no slang,no quote,Me trying to impress monk trade,unclassifiable,no slang,no quote
+"The Minnesota Renaissance Festival is one of the largest ones in the country! They have a fairy forest, a mermaid cove, and it's running for five more weekendsss",unclassifiable,no slang,no quote,"The Minnesota Renaissance Festival is one of the largest ones in the country! They have a fairy forest, a mermaid cove, and it's running for five more weekendsss",unclassifiable,no slang,no quote
+She just remembered the password,broadcast to the room,no slang,no quote,She just remembered the password,broadcast to the room,no slang,no quote
+the cut to you swingin the toilet paper i'm cryin,directed at broski,no slang,no quote,the cut to you swingin the toilet paper i'm cryin,directed at broski,no slang,no quote
+back after forever and just acting a damn fool,broadcast to the room,no slang,no quote,back after forever and just acting a damn fool,broadcast to the room,no slang,no quote
+THEY'VE HIT THE MONESTARY,unclassifiable,no slang,no quote,THEY'VE HIT THE MONESTARY,unclassifiable,no slang,no quote
+she is the best choice for audience participation like she gets INTO it,unclassifiable,no slang,no quote,she is the best choice for audience participation like she gets INTO it,unclassifiable,no slang,no quote
+This whole video felt like being a dog hearing it’s favorite word over and over again,unclassifiable,no slang,no quote,This whole video felt like being a dog hearing it’s favorite word over and over again,unclassifiable,no slang,no quote
+Diva monk screaming “THATS MY BROTHER” during the whip segment killed me,unclassifiable,no slang,quoting broski,Diva monk screaming “THATS MY BROTHER” during the whip segment killed me,unclassifiable,no slang,quoting broski
+"Our leader has gone out in a disguise to make sure everything and everyone in Broski Nation is thriving, first hand without being spotted and getting special treatment. We love a humble queen.",broadcast to the room,contains slang,no quote,"Our leader has gone out in a disguise to make sure everything and everyone in Broski Nation is thriving, first hand without being spotted and getting special treatment. We love a humble queen.",broadcast to the room,contains slang,no quote
+youtube cigarette after a hard day,unclassifiable,no slang,no quote,youtube cigarette after a hard day,unclassifiable,no slang,no quote
+She's wearing a wig it's bouta be the best video EVER,unclassifiable,no slang,no quote,She's wearing a wig it's bouta be the best video EVER,unclassifiable,no slang,no quote
+THE WAY SHE SILENCED THE CROWDDDDD IM CRYIIINNGGGGGAAAAA,unclassifiable,no slang,no quote,THE WAY SHE SILENCED THE CROWDDDDD IM CRYIIINNGGGGGAAAAA,unclassifiable,no slang,no quote
+5:17 IDK WHY BUT THIS KILLED ME,unclassifiable,no slang,quoting broski,5:17 IDK WHY BUT THIS KILLED ME,unclassifiable,no slang,quoting broski
+6:42 the way the crowd was SILENCED,unclassifiable,no slang,quoting broski,6:42 the way the crowd was SILENCED,unclassifiable,no slang,quoting broski
+That crowd control was just… wow,unclassifiable,no slang,no quote,That crowd control was just… wow,unclassifiable,no slang,no quote
+me thinking she went tryna be lowkey then she ends up on stage 5:22,unclassifiable,no slang,quoting broski,me thinking she went tryna be lowkey then she ends up on stage 5:22,unclassifiable,no slang,quoting broski
+"3:59 pickle in hand, I was alone",unclassifiable,0,1,"3:59 pickle in hand, I was alone",unclassifiable,no slang,quoting broski

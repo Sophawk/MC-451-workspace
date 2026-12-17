@@ -1,0 +1,75 @@
+---
+title: "Codebook"
+---
+`Version 1.0, October 29, 2026`
+Every variable, with its conceptual definition, its operational
+definition, and its coding rules.
+Study
+How Brittany Broski uses slang to form her online identity and its appearance in the
+comments of her YouTube videos.
+
+Unit of Analysis
+A single YouTube comment message.  Each message is coded independently of the messages around it.
+Each time Broski uses a slang term in a video
+Variable 1: message target
+Part
+Message target
+Conceptual definition
+The intended addressee of the message.
+Operational Definition
+After reading the message, the coder assigns 0 if message directed at Broski (contains an at-mention of the Broski’s name or channel name, or is a second-person address responding to Broski). Assign 1 if a message directed at another viewer (contains an at-mention of another account or is a reply to a specific prior message). Assign 2 if broadcast to the room (a reaction or comment with no specific addressee). Assign 3 if unclassifiable (none of the above criteria to settle the question).
+Level of measurement
+Nominal: 4 named categories with no order.
+Coded values
+0 = directed at Broski. 1 = directed at another viewer. 2= broadcast to the room. 3= unclassifiable.
+Edge-case decision rules
+Precedence: if a message both at-mentions Broski and performs the room, code 0; the explicit address takes precedence.
+If a message both is directed at Broski but does not have an at-mention and performs for the room, code 0
+
+Variable 2: slang usage by commenters
+Part
+Slang usage by commenters
+Conceptual definition
+The use of slang language (a word or phrase the creator uses in a sense a general dictionary does not list, or one she coined) in the comments of the selected Brittany Broski YouTube videos.
+Operational Definition
+Mark 1 if the comment contains a word or phrase from your slang list (the list your transcript pass builds), spelled as she spells it or in a close variant.
+Level of measurement
+Nominal: 2 categories with no order between them
+Coded values
+1= Contains slang	0 = no slang
+Edge-case decision rules
+	If a slang word is spelled differently but is clearly the same word, code 1
+If a comment quotes her and also uses her slang, code 1
+
+
+Variable 3: quoting Broski
+Part
+Quoting Broski
+Conceptual definition
+The use of words or phrases said by Broski in her YouTube videos being quoted in the comments.
+Operational Definition
+Mark 1 if the comment repeats a phrase of three or more words from the video it sits under, or puts her words in quotation marks.
+Level of measurement
+Nominal: 2 named categories with no order between them.
+Coded values
+1= Quoting Broski 	0 = no quote
+Edge-case decision rules
+If a comment quotes her and also uses her slang, code 1
+ If a comment uses an emoji to stand in for one of her lines, code 1
+
+Variable 4: slang usage by Broski
+Part
+Slang usage by Broski
+Conceptual definition
+The use of slang language (a word or phrase the creator uses in a sense a general dictionary does not list, or one she coined) by Brittany Broski in one of her selected YouTube videos.
+Operational Definition
+After watching one of Broski's videos, the coder assigns 0 if Broski uses slang that is directed at the viewers (contains a mention of the viewers, or is using words like "you", "you guys"). Assign 1 if Broski uses slang not directed at viewers (not directed specifically at viewers). Assign 2 if unclassifiable (none of the above criteria to settle the question).
+Level of measurement
+Nominal= named categories with no order
+Coded values
+0= slang directed at viewers 1= slang not directed at viewers 2= unclassifiable
+Edge-case decision rules
+If slang is said to a guest instead of the viewers, a generic "you" ("you know when you...") that isn't really aimed at the audience code 0
+Code 2 if slang only shows up as on-screen text
+
+
