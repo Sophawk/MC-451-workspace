@@ -130,7 +130,8 @@ analysis %>%
 **Write:** two to three sentences for the client on the three tables: what they show, and what
 they do not. Name the numbers.
 
-*Your answer:* The first table shows the amount of channels that are in each channel type, the second table shows the amount of channels that are have different channel sizes, and the third shows which messages are reaction versus commentary. They show the messages relationships as far as type of message and compares channel lengths and type. It does not show the how message size is effected by any of these variables.
+*Your answer:* The first two tables count messages. Out of the 31,309 messages,
+messages, 88.8 percent came from gaming channels. The third table shows which messages are reaction versus commentary. They show the messages relationships as far as type of message and compares channel lengths and type. It does not show the how message size is effected by any of these variables.
 
 ## Part 2: The three numbers
 
@@ -239,11 +240,11 @@ makes every bar the same height.
 
 ```{r}
 #| label: fig-band-type
-#| fig-alt: "Stacked bars showing the viewer band of each channel type, leaving out non-gaming on large channels due to no messages in that category."
+#| fig-alt: "Stacked bars showing showing each viewer band, split by channel type, leaving out non-gaming on large channels due to no messages in that category."
 fig_band_type <- analysis %>%
   filter(!is.na(channel_type)) %>%
   ggplot(aes(x = viewer_band, fill = channel_type)) +
-  geom_bar(position = "_fill") +                        # every bar scaled to 100%
+  geom_bar(position = "fill") +                        # every bar scaled to 100%
   scale_y_continuous(labels = scales::percent_format()) +
   scale_fill_v2v() +
   labs(title   = "Channel type within each viewer band",
@@ -262,7 +263,7 @@ ggsave("figures/band-by-type.png", fig_band_type, width = 7, height = 4.5, dpi =
 
 **Write:** The disclosure sentence, then two to three sentences of interpretation.
 
-*Your answer:* Disclosure sentence: I did not add the non-gaming category to the large channel section because there were no messages that fit said category. The chart shows large channels are all gaming, small is mostly gaming, and medium is a mix of both. This shows thatlarger channels have a higher tendency to be gaming channels.
+*Your answer:* Disclosure sentence: I did not add the 501 messages that did not have a channel type. The chart shows large channels are all gaming, small is mostly gaming, and medium is a mix of both. This shows that larger channels have a higher tendency to be gaming channels.
 
 ### Task 4.2: Message length by your code
 
@@ -291,7 +292,7 @@ ggsave("figures/length-by-reaction.png", fig_length_reaction, width = 6, height 
 
 **Write:** the disclosure sentence, then two to three sentences of interpretation.
 
-*Your answer:* Disclosure sentence: he box plot shows that commentary messages are often longer than reaction messages. Commentary messages had more spread out lengths while reaction messages were more condesnsed in their length, showing commentary messages are often longer than reaction messages.
+*Your answer:* Disclosure sentence: The box plot hides the outlier dots and and shows each of the thirty messages as a point. Commentary messages had more spread out lengths while reaction messages were more condesnsed in their length, showing commentary messages are often longer than reaction messages.
 
 ### Task 4.3: A figure of your own choice
 
@@ -318,7 +319,7 @@ fig_own <- analysis %>%
     x = "Characters per message",
     y = "Messages",
     caption = "Source: v2v package, November 2018 Twitch collection",
-    alt = "YOUR TURN: one sentence saying what the chart shows, for a reader who cannot see it."
+    alt = "Histogram showing the amount of messages per each message length."
   ) +
   v2v::theme_v2v()
 

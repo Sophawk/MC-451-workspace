@@ -1,0 +1,62 @@
+# Results
+
+<!--
+
+-->
+
+```{r}
+#| label: setup
+#| include: false
+library(tidyverse)
+library(janitor)
+library(v2v)
+library(effectsize)
+options(scipen = 10)
+coded <- read_csv("data/sample_code.csv")
+
+analysis <- read_csv("data/sample_code.csv")
+
+```
+
+## Descriptive Statistics
+
+<!--
+Write here: the counts or averages for every variable you coded, in sentences.
+
+THE TABLE. Paste the chunk that makes your table, then add two lines at the top of the chunk,
+right under its first line. Then type  %>%  at the end of its last line, and add one more line
+under it:  knitr::kable()  so it prints as a table. The two lines at the top, which you change
+to fit your table:
+#| label: tbl-counts
+#| tbl-cap: "How often each code appeared."
+The label must start with tbl- . In your text, write @tbl-counts and the rendered paper
+shows the table's number, such as "Table 3.1", as a link.
+-->
+
+## Figures
+
+<!--
+#| label: fig-codes
+#| fig-cap: "Distribution of coded variables across comments."
+#| fig-alt: "A bar chart. The tallest bar is for the most frequent category of each coded variable, the shortest is for the least frequent category."
+-->
+
+## The Test
+
+<!--
+analysis <- read_csv("data/coded_wrangled.csv") %>%
+  transmute(
+    outcome   = no_slang,
+    group2    = factor(quoting_broski, levels = c("Yes", "No")),
+    group3    = factor(message_target, levels = c("Broski", "Undefined", "Other")),
+    predictor = slang_use_by_commenters,
+    cat_a     = factor(quoting_broski, levels = c("Yes", "No")),
+    cat_b     = factor(slang_use_by_commenters, levels = c(0, 1))
+  )
+-->
+
+## Qualitative Themes
+
+<!--
+The three main themes taken away were few comments aimed at her, quotes by timestamp, and slang that comes in phrases. Few comments aimed at her came from a surprising finding that of the direction of comments, little were directed at Broski with most being undefined, or not directed at anyone in particular. Quotes by timestamp describes the finding that instead of using quotation marks to refer to things that happened in the YouTube videos, most comments used timestamps, like 15:30 to refer to what was said at that point in the video instead of quoting it directly. Slang that comes in phrases refers to slang that is comprised of multiple words instead of just one slang word. This happened with phrases like “clock it” instead of just one word.
+-->

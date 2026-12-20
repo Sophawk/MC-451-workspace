@@ -1,0 +1,45 @@
+# Methods
+
+<!--
+
+-->
+
+## Unit of Analysis
+
+<!-- A single YouTube comment message. Each message is coded independently of the messages around it. Each time Broski uses a slang term in a video. Each video transcript is recorded with words declared slang (a word or phrase the creator uses in a sense a general dictionary does not list, or one she coined) and added into the slang list. There are roughly 51 slang words used across the five selected videos. -->
+
+## Data Source
+
+<!--
+The study will collect 250 comments at 45 seconds, about 3.1 hours. It also covers the slang words used in five of Broski’s YouTube videos. The five videos being used are “I went to the ren faire”, “impossible makeup challenge with Trixie Mattel”, “I rank TikTok brain rot”, “watching more of my favorite TikToks”, and “turning myself into Yoda but im high”. All five videos were published between July 2024 and September 2026. Its edges: the selected YouTube videos and comments from these videos; comments from any account. I left out comments that were not included in the five videos previously listed as well as any comments in other languages. This was done to make sure that the comments were responding to similar situations in regard to the videos and the language was so I understood and could code comments based on their meaning. 
+-->
+
+## Sample
+
+<!--
+The study’s frame is the 250 comments under the five videos, the sample is drawn from the code_pass2-Sheet1 file, which holds the text of 25 comments from a selected 5 YouTube videos by Brittany Broski. The file keeps 25 comments from a stratified random sample between the 5 videos, passed through twice. The frame differs from the population in three ways. Comments that were deleted before collection, are not in it. Not all comment replies are used. Comments in other languages are not used.
+I use a stratified random sample: the frame is split into five strata, comments from each of the five selected YouTube videos, and 50 are drawn at random from each. Q1 asks how Broski uses slang to form her identity and Q2 asks if commenters use slang from Broski’s videos, choosing random comments from the videos will bring a mix of users and their use of slang based on what Brittany has used in said videos.
+The plan was to code 250 comments. I timed the pilot: 25 comments in 11.25 minutes, 45 seconds per comment with three variables. The full pass is 250 comments spanning 112 minutes; 1 hour and 52 minutes. Building the codebook and running this pilot took about 1.5 hours, so coding totals about 3.5 hours, inside the two-to-four-hour budget, with roughly the first third spent building. 
+-->
+
+## The Codebook
+
+<!--
+I coded the first 10 draws from each stratum, 25 comments, with the codebook frozen on 11/12. Code_2pass – Sheet1.csv has one row per tweet: comments, message target, slang use by commenters, and quoting Broski. Message target refers to the intended addressee of the message. With this variable, the coder assigns 0 if message is directed at Broski, 1 if a message directed at another viewer, 2 if broadcast to the room, or 3 if unclassifiable. Slang usage by commenters refers to the use of slang language (a word or phrase the creator uses in a sense a general dictionary does not list, or one she coined) in the comments of the selected YouTube videos. For this variable, you mark 1 if the comment contains a word or phrase from your slang list (the list your transcript pass builds), spelled as she spells it or in a close variant. Quoting Broski is when the use of words or phrases said by Broski in her YouTube videos being quoted in the comments. For this, you ark 1 if the comment repeats a phrase of three or more words from the video it sits under or puts her words in quotation marks. Slang direction by Broski describes the use of slang language (a word or phrase the creator uses in a sense a general dictionary does not list, or one she coined) by Brittany Broski is directed at in one of her selected YouTube videos. After watching one of Broski's videos, the coder assigns 0 if Broski uses slang that is directed at the viewers Assign 1 if Broski uses slang not directed at viewers, 2 if unclassifiable.The full codebook is in Appendix A.
+-->
+
+## Cases That Did Not Fit
+
+<!-- In run 1 of the codebook, variables were assigned to cases that did not fit the predefined categories. These cases were reviewed and either reassigned to appropriate categories or marked as unclassifiable. The cases were also marked incorrectly so the second pass was needed to correct them. -->
+
+## Preparing the Data
+
+<!--
+I coded the first 10 draws from each stratum, 25 comments, with the codebook frozen on 11/12. Code_2pass – Sheet1.csv has one row per tweet: comments, message target, slang use by commenters, and quoting Broski. I coded all 25 comments on 10/13 and recoded all 25 on 11-16, 72 hours later. For the second pass I copied the IDs and text the same sheet with the first set hidden. The passes agreed on 1.00 of all codes. The single-coder limitation of the study was that I was the only person coded everything so there was a lack of intercoder reliability.
+-->
+
+## Reliability
+
+<!--
+I coded the first 10 draws from each stratum, 25 comments, with the codebook frozen on 11/12. Code_2pass – Sheet1.csv has one row per tweet: comments, message target, slang use by commenters, and quoting Broski. I coded all 25 comments on 10/13 and recoded all 25 on 11-16, 72 hours later. For the second pass I copied the IDs and text the same sheet with the first set hidden. The passes agreed on 1.00 of all codes. The single-coder limitation of the study was that I was the only person coded everything so there was a lack of intercoder reliability.
+-->

@@ -1,0 +1,23 @@
+# Discussion
+
+<!--
+
+-->
+
+## Answering the Question
+
+<!--
+In reference to the current study, the use of generation z slang in YouTube content, specifically with influence Brittany Broski does not seem to have a significant connection to audience engagement in terms of vocabulary. Though there are reoccurrences of her slang use in comments, it is not a big occurrence.  According to the test this effect is small and thus, not statistically significant. For this reason, the4 result does not fit the expected theory that slang would have an effect on comment interactions. 
+-->
+
+## Significance and Size
+
+<!--
+The result was not statistically significant, and in practice quite small, with a small effect of  below .05.
+-->
+
+## Limits
+
+<!--
+I am the only coder, so every reliability claim I make is about my own consistency, not agreement between coders. I will recode 25 comments, 10 percent of the 250, at least 48 hours later with my first codes hidden, and report percent agreement per variable. I am using two safeguards. I wrote every rule before coding the sample. Each category has examples from a different YouTube video. With a second coder, I would double-code 50 comments, 20 percent of the sample, for each variable. I would train the coder with 25 comments from outside the sample, then settle each disagreement against the written rule. 
+-->

@@ -17,3 +17,7 @@ desktop.ini
 # Secrets. Never commit these.
 .Renviron
 .env
+
+
+data/derived/*-coding-sheet.csv
+data/derived/*-source.csv

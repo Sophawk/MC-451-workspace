@@ -17,3 +17,22 @@ coded <- coded %>%
 coded %>%
   count(slang_use_by_commenters)
 coded <- coded %>%
+nrow(coded)
+
+coded_no_slang <- coded %>%
+mutate(message_target = if_else(slang_use_by_commenters == 0, message_target, NA)) %>%
+mutate(no_slang = if_else(slang_use_by_commenters == 0, 1, 0)) %>%
+mutate(quoting_broski = if_else(slang_use_by_commenters == 0, quoting_broski, NA)) %>%
+mutate(slang_use_by_commenters = if_else(slang_use_by_commenters == 0, slang_use_by_commenters, NA))
+
+coded <- coded %>%
+  mutate(desc_length = nchar(desc)) %>%
+  glimpse()
+
+coded <- coded %>%
+  mutate(desc_length = nchar(desc)) %>%
+  glimpse()
+
+write_csv(coded, "data/coded_wrangled.csv")
+
+read_rds("data/coded_wrangled.csv") %>%

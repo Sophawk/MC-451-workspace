@@ -342,7 +342,7 @@ Read your coding sheet into R and tidy its column names.
 
 ```{r}
 #| label: read-codes
-codes <- read_csv("data/coding-form - coding-form.csv") %>% # the form you filled in
+codes <- read_csv("data/coding-form.csv") %>% # the form you filled in
   clean_names()                                # lowercase, underscores
 ```
 
@@ -417,7 +417,7 @@ Save the finished table as `twitch_analysis.RDS`.
 ```{r}
 #| label: export
 # MC 501 only: reviewer-facing comment 3 goes here (see Part 8).
-save_rds(analysis, "data/twitch_analysis.RDS")  # save
+write_rds(analysis, "data/twitch_analysis.RDS")  # save
 
 read_rds("data/twitch_analysis.RDS") %>%              # load it back
   nrow()                                              # and count the rows

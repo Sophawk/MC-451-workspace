@@ -1,0 +1,218 @@
+# Codebook
+
+<!--
+Variable 1: message target
+
+Part 
+
+Message target
+
+Conceptual definition 
+
+The intended addressee of the message.
+
+Operational Definition
+
+After reading the message, the coder assigns 0 if message directed at Broski 
+(contains an at-mention of the Broski’s name or channel name, or is a second-person 
+address responding to Broski). Assign 1 if a message directed at another viewer (contains 
+an at-mention of another account or is a reply to a specific prior message). Assign 2 if 
+broadcast to the room (a reaction or comment with no specific addressee). Assign 3 if 
+unclassifiable (none of the above criteria to settle the question).
+
+Level of measurement
+
+Nominal: 4 named categories with no order.
+
+Coded values
+
+0 = directed at Broski. 1 = directed at another viewer. 2= broadcast to the room. 3= 
+unclassifiable.
+
+Edge-case decision rules 
+
+Precedence: if a message both at-mentions Broski and performs the room, code 0; 
+the explicit address takes precedence.
+
+If a message both is directed at Broski but does not have an at-mention and 
+performs for the room, code 0
+
+Variable 2: slang usage by commenters
+
+Part 
+
+Slang usage by commenters
+
+Conceptual definition
+
+The use of slang language (a word or phrase the creator uses in a sense a general 
+dictionary does not list, or one she coined) in the comments of the selected Brittany Broski 
+YouTube videos. 
+
+Operational Definition
+
+Mark 1 if the comment contains a word or phrase from your slang list (the list your 
+transcript pass builds), spelled as she spells it or in a close variant.
+
+Level of measurement 
+
+Nominal: 2 categories with no order between them
+
+Coded values
+
+1= Contains slang 0 = no slang
+
+Edge-case decision rules
+
+If a slang word is spelled differently but is clearly the same word, code 1
+
+If a comment quotes her and also uses her slang, code 1 
+
+Variable 3: quoting Broski 
+
+Part 
+
+Quoting Broski
+
+Conceptual definition
+
+The use of words or phrases said by Broski in her YouTube videos being quoted in the 
+comments.
+
+Operational Definition
+
+Mark 1 if the comment repeats a phrase of three or more words from the video it sits 
+under, or puts her words in quotation marks.
+
+Level of measurement 
+
+Nominal: 2 named categories with no order between them.
+
+Coded values
+
+1= Quoting Broski 0 = no quote
+
+Edge-case decision rules
+
+If a comment quotes her and also uses her slang, code 1 
+
+If a comment uses an emoji to stand in for one of her lines, code 1
+
+Variable 4: slang direction by Broski
+
+Part 
+
+Slang direction by Broski 
+
+Conceptual definition
+
+Who the use of slang language (a word or phrase the creator uses in a sense a 
+general dictionary does not list, or one she coined) by Brittany Broski is directed at in one of 
+her selected YouTube videos.
+
+Operational Definition
+
+After watching one of Broski's videos, the coder assigns 0 if Broski uses slang that is 
+directed at the viewers (contains a mention of the viewers, or is using words like "you", "you 
+
+guys"). Assign 1 if Broski uses slang not directed at viewers (not directed specifically at 
+viewers). Assign 2 if unclassifiable (none of the above criteria to settle the question).
+
+Level of measurement 
+
+Nominal= named categories with no order 
+
+Coded values
+
+0= slang directed at viewers 1= slang not directed at viewers 2= unclassifiable
+
+Edge-case decision rules
+
+If slang is said to a guest instead of the viewers, a generic "you" ("you know when you...") 
+that isn't really aimed at the audience code 0
+
+Code 2 if slang only shows up as on-screen text
+
+Decision rules for the whole codebook 
+
+1. Before coding, check that the comment is from one of Broski’s 5 selected videos. If a 
+comment is not from the selected videos, it should not be coded.
+
+2. Quotes in transcript where the speaker is ambiguous will be coded as 2 (unclassifiable). 
+
+3. Code what the comment says, not who sent it: unless the comment is from Broski.
+
+Examples 
+
+Message target 0
+
+A comment directed at Broski discusses how they feel they would be like Broski if 
+they were more extroverted and they yearn for that
+
+Commenter saying she missed Broski
+
+Message target 1
+
+A comment responded to another comment about Broski being dressed as a 
+German munk by comparing her to Narcissus and Goldmund
+
+A comment responding to another comment about how coveted being a shift lead at 
+hot topic was
+
+Message target 2
+
+Comment talks about how watching the video made them feel like a dog hearing it’s 
+favorite word 
+
+Comment saying this video made them forget what Yoda looks like
+
+Message target 3
+
+Comments says youtube cigarette after a hard day
+
+Commenter putting words with colons to other words 
+
+Slang usage by commenters 1
+
+Quoting slang word “gurking” used by Broski
+
+Quoting slang word “declien” used by Broski
+
+Slang usage by commenters 0
+
+Commenter talking about how they enjoy her filming setup 
+
+Commenter talking about how they like that Broski still acts the same when high
+
+quoting Broski 1
+
+comment quoting Broski saying she wants a boy haircut and commenting how 
+
+comment quoting Broski about a video idea and responding that they would watch it
+
+quoting Broski 0
+
+comment compares Broski and Trixie to two other Youtubers
+
+comment talks about Broski being chronically online and enjoying it
+
+slang usage by Broski 0
+
+At 1:50 Broski calls viewers “Broski Nation”
+
+At 1:10 or Trixie video Broski say to “get the fuck into that”
+
+slang usage by Broski 1
+
+At 0:40 Broski refers to Trixie as “Trisha Martel”
+
+At 9:58 in brainrot video Broski says simulated content is “S tier”
+
+slang usage by Broski 2
+
+at 3:32 of the ren faire video another person in the video uses the slang work 
+“Gurkin”
+
+at 0:05 of the Trixie and Broski video Trixie tells Broski to “let the girls know what the 
+tea is”
+-->
